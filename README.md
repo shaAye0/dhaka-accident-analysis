@@ -1,10 +1,10 @@
-# 🚦 Dhaka Road Accident Analysis & Classification
+#  Dhaka Road Accident Analysis & Classification
 
 A complete data science project analyzing **17,497 road accident records** from Dhaka, Bangladesh (2007–2021) — including EDA, feature engineering, and multi-class severity classification using 6 machine learning models.
 
 ---
 
-## 📁 Project Structure
+##  Project Structure
 
 ```
 dhaka-accident-analysis/
@@ -38,7 +38,7 @@ dhaka-accident-analysis/
 
 ---
 
-## 📊 Dataset Overview
+## Dataset Overview
 
 | Column | Type | Description |
 |---|---|---|
@@ -54,7 +54,7 @@ dhaka-accident-analysis/
 
 ---
 
-## 🔬 What the Notebook Does
+##  What the Notebook Does
 
 1. **EDA** — Distribution analysis, temporal trends, location hotspots
 2. **Feature Engineering** — Season mapping, cyclical month encoding, risk flags
@@ -63,15 +63,15 @@ dhaka-accident-analysis/
    - Logistic Regression
    - Decision Tree
    - K-Nearest Neighbors
-   - Random Forest ⭐
+   - Random Forest 
    - Gradient Boosting
-   - XGBoost ⭐
+   - XGBoost 
 5. **Evaluation** — Confusion matrix, classification report, 5-fold cross-validation
 6. **Explainability** — SHAP values for XGBoost
 
 ---
 
-## 🚀 How to Run
+## How to Run
 
 ### Option A — Google Colab (recommended)
 1. Go to [colab.research.google.com](https://colab.research.google.com)
@@ -89,7 +89,7 @@ jupyter notebook notebooks/dhaka_accident_analysis.ipynb
 
 ---
 
-## 📦 Requirements
+##  Requirements
 
 ```
 pandas
@@ -104,22 +104,8 @@ imbalanced-learn
 
 ---
 
-## 📈 Sample Results
 
-| Model | Accuracy | F1-Score |
-|---|---|---|
-| XGBoost | ~0.62 | ~0.61 |
-| Random Forest | ~0.61 | ~0.60 |
-| Gradient Boosting | ~0.59 | ~0.58 |
-| Decision Tree | ~0.54 | ~0.53 |
-| Logistic Regression | ~0.48 | ~0.47 |
-| K-Nearest Neighbors | ~0.46 | ~0.45 |
-
-> Actual results will vary. The moderate accuracy reflects the real-world complexity of accident severity prediction from categorical features alone.
-
----
-
-## 💡 Key Insights
+## Key Insights
 
 - **Rainy weather** and **uncontrolled junctions** are consistently associated with higher severity accidents
 - **Night and dusk** conditions show elevated death rates
@@ -128,14 +114,6 @@ imbalanced-learn
 
 ---
 
-## 👤 Author
-
-**Your Name**  
-🎓 [Your Institution]  
-📧 your.email@example.com  
-🔗 [LinkedIn](https://linkedin.com) | [GitHub](https://github.com/YOUR_USERNAME)
-
----
 
 ## 📄 License
 
